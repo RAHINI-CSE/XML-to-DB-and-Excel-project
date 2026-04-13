@@ -1,0 +1,19 @@
+<users>
+    <user>
+        <id>1</id>
+        <name>Rahini</name>
+        <email>rahini@example.com</email>
+    </user>
+
+    <user>
+        <id>2</id>
+        <name>Arun</name>
+        <email>arun@example.com</email>
+    </user>
+
+    <user>
+        <id>3</id>
+        <name>Divya</name>
+        <email>divya@example.com</email>
+    </user>
+</users>
